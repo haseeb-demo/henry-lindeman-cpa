@@ -1,0 +1,9 @@
+# /Henry Lindeman, CPA/
+
+Canonical Origin: https://haseeb-demo.github.io/henry-lindeman-cpa
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/henry-lindeman-cpa/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/henry-lindeman-cpa/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/henry-lindeman-cpa/robots.txt): Crawler rules and permissions.
